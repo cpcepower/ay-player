@@ -1,3 +1,31 @@
+version 202611 — release publique : chansons Atari ST pré-rendues (.BIN), playlist aléatoire corrigée
+
+- **Chansons Atari ST pré-rendues** : les rips .BIN du corpus DW_ST_Music se jouent
+  directement — DWST (David Whittaker : 2e ère, jingles, customs), JSST (Justin
+  Scharvona : Lemmings, Godfather, James Pond 2, Knightmare, Predator 2, Robozone),
+  RJST (Richard Joseph : James Pond, Magic Pockets, MegaLoMania) et RHST (Rob Hubbard :
+  Goldrunner, Jupiter Probe, Thrust, Thunder Cats, Warhawk, Yolanda). Cartouche dédié
+  par famille, horloge basculable AY 1 MHz (portage CPC) / YM2149 2 MHz (native ST),
+  piste du pattern AY, moteurs calés sur les désassemblages 68k et les rips YM de
+  référence (tempo, mapping des effets, boucles au point exact).
+- **Rendu sous-trames** : Dragons Breath (RJST) joue ses 12 ticks moteur par VBL
+  (600 Hz) au lieu d'un état AY par image ; l'ordonnanceur kernel/worklet gère les
+  cadences fractionnaires sans dérive (rendu 50/60 Hz inchangé).
+- **Playlist aléatoire corrigée** : en mode Random la liste se repositionne
+  exactement sur le module en cours, à n'importe quel niveau de zoom, et le tirage ne
+  retombe plus sur la piste en cours.
+- **Correctif IT** : les modules Impulse Tracker .it chargent à nouveau (collision du
+  nom LOOP_PINGPONG avec le replayer XM).
+- **MIDI** : grille de mesures GM sous le cartouche des .mid, conservée pendant les
+  rendus OPL2/OPL3 et SoundFont ; numéros de ligne à 3 chiffres partout dans la piste
+  du pattern.
+- **Couper une voix** : dans le panneau des ondes des modules multi-voix, un clic
+  direct sur la voie du canvas la coupe (remplace les keycaps de mute, peu lisibles
+  dès que le nombre de voix grimpe).
+- Service worker : cache ay-player-202611. Version affichée 202611.
+
+---
+
 lot 202611.93 — release publique : Furnace ancien format, cycle compact 3 vues, écrans petits
 
 - **Furnace Tracker ancien format** : les modules .fur des vieilles versions se jouent

@@ -26,6 +26,7 @@ et fonctionne ensuite intégralement hors ligne (service worker).
 | VGM | VGM / VGZ avec puce YM2149 / AY-3-8910 |
 | Trackers ZX / CPC | AKG (Arkos Tracker 3), AKY (Arkos Tracker 2/3 export streamé), AKS (chanson source Arkos Tracker), PT3/PT2/PT1 (Pro Tracker / Vortex Tracker), ASC Sound Master, STC/ST1/ST3 (Sound Tracker), ST128/ST1X/ST2 (Soundtrakker), STP (Sound Tracker Pro), PSM (Pro Sound Maker), PSC (Pro Sound Creator), SQT (SQ-Tracker), SKS (STarKos), GTR (Global Tracker), FTC (Fast Tracker ZX), CHP (ChipNSFX), FUR (Furnace Tracker, ancien format v33..156 et moderne), TS (TurboSound, 2 puces) |
 | Trackers Amiga / PC | MOD (Amiga ProTracker), FC (Future Composer 1.0-1.4), S3M (Scream Tracker 3, GUS + OPL2/OPL3), XM (FastTracker II), IT (Impulse Tracker), DW (David Whittaker .dw/.dwold) |
+| Chansons Atari ST pré-rendues | .BIN : DWST (David Whittaker), JSST (Justin Scharvona : Lemmings, James Pond 2), RJST (Richard Joseph : James Pond, Magic Pockets), RHST (Rob Hubbard : Goldrunner, Thrust, Thunder Cats) |
 | MIDI | SMF (.mid) avec rendu au choix : puce AY, OPL2/OPL3 (AdLib) ou banque SF2 (SoundFont 2 locale) |
 | Audio simple | MP3, WAV, OGG/OGA, FLAC (décodés par le navigateur) |
 
