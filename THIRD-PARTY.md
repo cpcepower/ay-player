@@ -5,7 +5,7 @@ Original YM/AY player © 2016-2026 Megachur (Yoann Courtois) for www.cpc-power.c
 noncommercial. L'émulation AY-3-8910 (ay.js), le lecteur YM/AY et le cœur du player sont de
 Megachur. Diffusion modifiée : chaque fichier modifié porte un avis « MODIFIED October 2026 »,
 conformément aux termes de la licence d'origine (une copie des sources modifiés lui a été
-adressée à ycourtois@hotmail.com).
+adressée à ycourtois (at) hotmail.com).
 
 ## Format YM / StSound — Arnaud Carré (Leonard)
 Le format de dump YM a été créé par **Arnaud Carré (Leonard)** pour son player ST-Sound.
@@ -62,9 +62,6 @@ Les décodeurs AKG (export « AT30 »), AKY (export streamé AT2/AT3) et AKS (ch
 ZIP+XML) reproduisent le comportement des players officiels d'Arkos Tracker (GPL v3),
 transcrits à titre de référence — aucun code du player officiel n'est intégré.
 L'export AKM n'est pas encore supporté.
-
-## cpc-power.com
-Hébergeur du player original et source des dumps YM ; voir www.cpc-power.com.
 
 ## PolyForm Noncommercial 1.0.0
 La présente diffusion est sous licence PolyForm Noncommercial 1.0.0 (voir LICENSE) :
