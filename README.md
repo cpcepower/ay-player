@@ -2,8 +2,7 @@
 
 Lecteur de musiques rétro Atari ST / Amstrad CPC / ZX Spectrum fonctionnant dans n'importe quel
 navigateur moderne, sans installation. Il est basé sur l'émulation AY-3-8910 / YM2149 du player
-original de **Megachur (Yoann Courtois)** pour [www.cpc-power.com](https://www.cpc-power.com),
-avec son accord, et modernisé (Web Audio, AudioWorklet, PWA).
+original de **Megachur (Yoann Courtois)** modernisé (Web Audio, AudioWorklet, PWA).
 
 ## Utilisation
 
