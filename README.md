@@ -38,8 +38,8 @@ FR/EN/ES/DE/IT, affichage adapté aux petits écrans.
 
 ## Crédits et licence
 
-- Player YM/AY original © 2016-2026 **Megachur (Yoann Courtois)** pour www.cpc-power.com —
-  freeware non commercial. Chaque fichier modifié conserve son avis « MODIFIED October 2026 ».
+- Player YM/AY original © 2016-2026 **Megachur (Yoann Courtois)** —
+  freeware non commercial.
 - Format YM / StSound créé par **Arnaud Carré (Leonard)** :
   http://leonard.oxg.free.fr/ymformat.html
 - Décompression LZH : Haruhiko Okumura (domaine public).
